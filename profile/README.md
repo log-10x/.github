@@ -55,7 +55,13 @@ Compare with [Cribl, Grepr and Tero](https://doc.log10x.com/faq/general/#compari
 | [terraform-aws-tenx-retriever](https://github.com/log-10x/terraform-aws-tenx-retriever) | Retriever: offloaded logs in S3, on demand |
 | [homebrew-tap](https://github.com/log-10x/homebrew-tap) | Install on macOS with Homebrew |
 
-The Receiver runs beside the existing forwarder: Fluent Bit, Fluentd, Filebeat, Logstash, OTel Collector, Vector, Splunk UF or Datadog Agent. [Deploy guide](https://doc.log10x.com/apps/receiver/deploy/)
+### Integrations
+
+The Receiver runs beside the existing forwarder ([deploy guide](https://doc.log10x.com/apps/receiver/deploy/)).
+
+- **Forwarders**: Fluent Bit, Fluentd, Filebeat, Logstash, OTel Collector, Vector, Splunk UF, Datadog Agent
+- **Log platforms**: Splunk, Datadog, Elastic, CloudWatch
+- **Object storage**: S3 and S3-compatible stores
 
 ---
 
