@@ -4,7 +4,7 @@
 
 <h1 align="center">Log10x</h1>
 
-<p align="center"><strong>Log10x builds the 10x Engine: control log &amp; observability costs.</strong></p>
+<p align="center"><strong>The 10x Engine cuts log costs inside the customer's own infrastructure.</strong></p>
 
 <p align="center">
   <a href="https://www.log10x.com">Website</a> &nbsp;·&nbsp;
@@ -17,9 +17,15 @@
 
 Log10x cuts log costs before logs reach Splunk, Elastic, Datadog or CloudWatch. It makes events smaller on Splunk and self-managed Elasticsearch, and routes chosen lines to cheaper storage.
 
-The 10x Engine runs inside the customer's own infrastructure, and log data never leaves the customer's environment. Log10x is the company. The 10x Engine is the product.
+The 10x Engine runs inside the customer's own infrastructure, and log data never leaves the customer's environment.
 
 The Log10x engine is free on up to 10 nodes with no licence token, and priced per node above that. [Pricing](https://www.log10x.com/pricing)
+
+### Start here
+
+- [log10x-mcp](https://github.com/log-10x/log10x-mcp): ask an AI assistant such as Claude or Cursor what each log pattern costs.
+- [Dev CLI](https://doc.log10x.com/engine/launcher/dev/): run the 10x Engine on a local log file and see its reduction ratio in minutes.
+- [siem-check](https://github.com/log-10x/siem-check): see which dashboards and alerts use a log pattern before it is dropped. No account.
 
 ### Three ways to cut the bill
 
@@ -31,17 +37,11 @@ Each one keeps every line.
 
 Compare with [Cribl, Grepr and Tero](https://doc.log10x.com/faq/general/#comparisons).
 
-### Start here
-
-- [log10x-mcp](https://github.com/log-10x/log10x-mcp): ask an AI assistant such as Claude or Cursor what each log pattern costs.
-- [Dev CLI](https://doc.log10x.com/engine/launcher/dev/): run the 10x Engine on a local log file and see its reduction ratio in minutes.
-- [siem-check](https://github.com/log-10x/siem-check): see which dashboards and alerts use a log pattern before it is dropped. No account.
-
 ### Measured results
 
 - [Log compaction measured on 15 public datasets](https://www.log10x.com/blog/log-compaction-measured/), with the commands to rerun it.
 - [Splunk licence usage](https://github.com/log-10x/benchmarks/tree/main/splunk-license): the bytes Splunk counts for raw and for compact events.
-- [benchmarks](https://github.com/log-10x/benchmarks): the data, configuration and results behind these figures.
+- [benchmarks](https://github.com/log-10x/benchmarks): the harnesses, configs and reference results behind these figures.
 
 ### Repositories
 
