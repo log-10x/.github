@@ -50,9 +50,3 @@ action against anyone who reports in good faith, does not access or modify data
 belonging to others, and does not degrade the service for anyone else.
 
 There is no bug bounty. We will credit you if you want to be credited.
-
-## Scope note, stated plainly
-
-Log10x is a small company. There is no security team and no 24/7 rota. The
-response commitments above are what one person can actually meet, which is why
-they are what they are rather than something more impressive.
